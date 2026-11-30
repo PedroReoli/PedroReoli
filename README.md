@@ -33,27 +33,27 @@ Local-first desktop workspace for planning and documentation, with offline AI. P
 ### Stack
 
 <p align="center">
-  <img height="28" src="https://cdn.simpleicons.org/react/ffffff" alt="React" title="React" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ffffff"><img height="28" src="https://cdn.simpleicons.org/react/000000" alt="React" title="React"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/typescript/ffffff" alt="TypeScript" title="TypeScript" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/ffffff"><img height="28" src="https://cdn.simpleicons.org/typescript/000000" alt="TypeScript" title="TypeScript"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/nextdotjs/ffffff" alt="Next.js" title="Next.js" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff"><img height="28" src="https://cdn.simpleicons.org/nextdotjs/000000" alt="Next.js" title="Next.js"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/nodedotjs/ffffff" alt="Node.js" title="Node.js" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/ffffff"><img height="28" src="https://cdn.simpleicons.org/nodedotjs/000000" alt="Node.js" title="Node.js"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/javascript/ffffff" alt="JavaScript" title="JavaScript" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/ffffff"><img height="28" src="https://cdn.simpleicons.org/javascript/000000" alt="JavaScript" title="JavaScript"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/python/ffffff" alt="Python" title="Python" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ffffff"><img height="28" src="https://cdn.simpleicons.org/python/000000" alt="Python" title="Python"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-plain.svg" alt="C#" title="C#" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23-ffffff?style=flat-square"><img height="28" src="https://img.shields.io/badge/C%23-000000?style=flat-square" alt="C#" title="C#"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/dotnet/ffffff" alt=".NET" title=".NET" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/dotnet/ffffff"><img height="28" src="https://cdn.simpleicons.org/dotnet/000000" alt=".NET" title=".NET"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/postgresql/ffffff" alt="PostgreSQL" title="PostgreSQL" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/ffffff"><img height="28" src="https://cdn.simpleicons.org/postgresql/000000" alt="PostgreSQL" title="PostgreSQL"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/docker/ffffff" alt="Docker" title="Docker" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/ffffff"><img height="28" src="https://cdn.simpleicons.org/docker/000000" alt="Docker" title="Docker"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/tailwindcss/ffffff" alt="Tailwind CSS" title="Tailwind CSS" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tailwindcss/ffffff"><img height="28" src="https://cdn.simpleicons.org/tailwindcss/000000" alt="Tailwind CSS" title="Tailwind CSS"></picture>
   &nbsp;
-  <img height="28" src="https://cdn.simpleicons.org/git/ffffff" alt="Git" title="Git" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/ffffff"><img height="28" src="https://cdn.simpleicons.org/git/000000" alt="Git" title="Git"></picture>
 </p>
