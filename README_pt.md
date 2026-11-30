@@ -3,20 +3,18 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pedro-lucas-reis-a93945171/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@pedrosousa2160"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="mailto:pedrosousa2160@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/pedro-lucas-reis-a93945171/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@pedrosousa2160"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:pedrosousa2160@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-Full Stack AI Engineer com foco em IA aplicada (LLMs, RAG, MCP) e apps em produção com React, Next.js, TypeScript, Python e C#.
+Full Stack AI Engineer. Eu construo aplicações web em produção e sistemas de IA aplicada, com foco em LLMs, RAG, MCP e ferramentas para agentes.
 
-Eu construo design systems (500+ componentes, até 70% menos tempo de dev) e ferramentas para agentes, e estou disponível para trabalho remoto a partir do Brasil.
+Stack: React, Next.js, TypeScript, Node.js, Python, C#/.NET, PostgreSQL e Docker. Já entreguei design systems com 500+ componentes, reduzindo em até 70% o tempo de entrega de novas telas.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,cs,dotnet,postgres,docker" alt="TypeScript, React, Next.js, Node.js, Python, C#, .NET, PostgreSQL, Docker" />
-</p>
+Trabalho remoto a partir do Brasil.
 
-### Projetos em destaque
+### Projetos
 
 **[Achilles](https://github.com/PedroReoli/Achilles-CDP-Agent)**  
 Servidor MCP que opera Chrome, Edge e apps Windows para agentes de IA.
@@ -26,3 +24,8 @@ Modelo LoRA de ações de UI (1.5B). Dataset e eval holdout no [Kaggle](https://
 
 **Organon**  
 Workspace desktop local-first para planejamento e documentação, com IA offline. Por enquanto, privado.
+
+### Artigos
+
+- [Meu script disse 100%. Ele só tinha validado o gerador](https://medium.com/@pedrosousa2160/meu-script-disse-100-ele-s%C3%B3-tinha-validado-o-gerador-d7433b381927) (Medium, 2026)
+- [FalaAtípica: tecnologia assistiva para crianças com atraso de fala](https://conferencias.unifoa.edu.br/tc/article/view/2519) (Tudo é Ciência, 2026)
