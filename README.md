@@ -1,59 +1,44 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Pedro Lucas Reis, Full Stack AI Engineer" width="900" />
-</div>
+![Pedro Lucas Reis, Full Stack Developer & AI Engineer](assets/header.svg)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pedro-lucas-reis-a93945171/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@pedrosousa2160"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="mailto:pedrosousa2160@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/pedro-lucas-reis-a93945171/) · [Hugging Face](https://huggingface.co/pedroreoli) · [Kaggle](https://www.kaggle.com/pedroreoli) · [Medium](https://medium.com/@pedrosousa2160) · [Email](mailto:pedrosousa2160@gmail.com) · [Português](README_pt.md)
 
-Full Stack AI Engineer. I build production web applications and applied AI systems, with a focus on LLMs, RAG, MCP and agent tooling.
+I’m a full stack developer and AI engineer based in Brazil, open to remote roles worldwide. I have 4+ years of experience building ERP systems, enterprise portals and SaaS products.
 
-Stack: React, Next.js, TypeScript, Node.js, Python, C#/.NET, PostgreSQL and Docker. I have shipped design systems with 500+ components, reducing new-screen delivery time by up to 70%.
+My open-source work explores how AI agents interact with browsers and desktop apps, and how to check the actions they propose before execution.
 
-I work remotely from Brazil.
+## Engineering highlights
 
-### Projects
+- At **SIVIS**, I modernized user interfaces and software integrations.
+- At **Autocom3**, I helped build a React and TypeScript design system with **500+ components** and a Next.js portal with **120+ pages** serving **20+ organizations**.
+- At **Domus**, I built SaaS products, automated business workflows and developed remote desktop tools.
+- Through **EVA.Tech**, a UniFOA and SEBRAE program, I mentored **30+ participants** in programming and web development.
 
-**[Achilles](https://github.com/PedroReoli/Achilles-CDP-Agent)**  
-MCP server that drives Chrome, Edge and Windows apps for AI agents.
+## Selected projects
 
-**[Argos](https://github.com/PedroReoli/argos-action)**  
-LoRA UI-action model (1.5B). Dataset and holdout eval on [Kaggle](https://www.kaggle.com/datasets/pedroreoli/argos-computer-use-mcp) (schema 121/132, action 56/132).
+### [Achilles CDP Agent](https://github.com/PedroReoli/Achilles-CDP-Agent)
 
-**Organon**  
-Local-first desktop workspace for planning and documentation, with offline AI. Private for now.
+An MCP server that lets AI agents inspect and control Chrome, Edge and Windows apps using the Chrome DevTools Protocol and Windows UI Automation.
 
-### Articles
+### [Argos-Action-1.5B](https://github.com/PedroReoli/argos-action)
+
+A research prototype that uses a 1.5B-parameter model fine-tuned with LoRA to propose UI actions. A separate set of deterministic rules checks those actions before execution. [Dataset and evaluation on Kaggle](https://www.kaggle.com/datasets/pedroreoli/argos-computer-use-mcp)
+
+### RemoteDesk
+
+A remote desktop application I developed at Domus with Rust and Tauri. It exposes 44 MCP tools that agents can use to interact with a remote computer.
+
+## Technical stack
+
+- **Frontend** · TypeScript, React, Next.js, React Native, Tailwind CSS
+- **Backend & data** · Node.js, NestJS, Python, C#/.NET, PostgreSQL, SQL Server
+- **Applied AI** · LLMs, RAG, MCP, Computer Use, LoRA
+- **Tools & platforms** · Git, CI/CD, Playwright, Electron, Tauri, n8n
+
+## Writing & research (in Portuguese)
 
 - [Meu script disse 100%. Ele só tinha validado o gerador](https://medium.com/@pedrosousa2160/meu-script-disse-100-ele-s%C3%B3-tinha-validado-o-gerador-d7433b381927) (Medium, 2026)
 - [FalaAtípica: tecnologia assistiva para crianças com atraso de fala](https://conferencias.unifoa.edu.br/tc/article/view/2519) (Tudo é Ciência, 2026)
 
-### Stack
+## Education
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ffffff"><img height="28" src="https://cdn.simpleicons.org/react/000000" alt="React" title="React"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/ffffff"><img height="28" src="https://cdn.simpleicons.org/typescript/000000" alt="TypeScript" title="TypeScript"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff"><img height="28" src="https://cdn.simpleicons.org/nextdotjs/000000" alt="Next.js" title="Next.js"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/ffffff"><img height="28" src="https://cdn.simpleicons.org/nodedotjs/000000" alt="Node.js" title="Node.js"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/ffffff"><img height="28" src="https://cdn.simpleicons.org/javascript/000000" alt="JavaScript" title="JavaScript"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ffffff"><img height="28" src="https://cdn.simpleicons.org/python/000000" alt="Python" title="Python"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23-ffffff?style=flat-square"><img height="28" src="https://img.shields.io/badge/C%23-000000?style=flat-square" alt="C#" title="C#"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/dotnet/ffffff"><img height="28" src="https://cdn.simpleicons.org/dotnet/000000" alt=".NET" title=".NET"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/ffffff"><img height="28" src="https://cdn.simpleicons.org/postgresql/000000" alt="PostgreSQL" title="PostgreSQL"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/ffffff"><img height="28" src="https://cdn.simpleicons.org/docker/000000" alt="Docker" title="Docker"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tailwindcss/ffffff"><img height="28" src="https://cdn.simpleicons.org/tailwindcss/000000" alt="Tailwind CSS" title="Tailwind CSS"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/ffffff"><img height="28" src="https://cdn.simpleicons.org/git/000000" alt="Git" title="Git"></picture>
-</p>
+**B.Sc. in Information Systems** · UniFOA · 2022–2025
